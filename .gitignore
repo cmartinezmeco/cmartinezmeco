@@ -1,0 +1,5 @@
+# Archivos locales que no van al perfil
+*.jpg
+*.png
+vista-previa.html
+cabecera/
