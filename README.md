@@ -27,8 +27,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AlfonsoJimena/multimodal-analyst-assistant"><img src="assets/cards/p-multi.webp" width="49%" alt="Multimodal Analyst Assistant — data assistant for a ride-hailing fleet, team of 5. Gesture recognition with MediaPipe, a three-site streaming platform (Kafka → Spark bronze/silver/gold → Postgres with failover and monitoring) and an LLM agent that answers questions about the data."/></a>
-  <img src="assets/cards/p-tenis.webp" width="49%" alt="Table Tennis Club App — installable PWA for a real club, solo project, private and in progress. Staff call up players, players and families reply from their phones, and the club keeps teams, calendar and results in one place. TypeScript, React, Supabase. 23 accounts in use."/>
+  <a href="https://github.com/AlfonsoJimena/multimodal-analyst-assistant"><img src="assets/cards/p-multi.webp" width="100%" alt="Multimodal Analyst Assistant — data assistant for a ride-hailing fleet, team of 5. Three independent proofs of concept: gesture recognition with MediaPipe (webcam → MediaPipe → RF/SVM/CNN), a three-site streaming platform (producer → Kafka → Spark bronze/silver/gold → Postgres) with failover and Prometheus + Grafana monitoring, and an LLM agent (Streamlit → FastAPI → LLM + tools) that answers questions about the data."/></a>
 </p>
 
 <p align="center">
